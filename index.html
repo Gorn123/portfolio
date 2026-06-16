@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>Yootthapoom Jain | Portfolio</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:Poppins,sans-serif}
+body{background:#0b1220;color:#e5e7eb}
+nav{position:fixed;top:0;width:100%;background:#0b1220dd;padding:15px 8%;backdrop-filter:blur(8px)}
+nav a{color:#fff;text-decoration:none;margin:0 12px}
+.hero{min-height:100vh;display:flex;align-items:center;padding:0 8%;background:linear-gradient(135deg,#0f172a,#2563eb)}
+.hero h1{font-size:4rem}
+.hero p{max-width:700px;margin:20px 0}
+.btn{display:inline-block;padding:12px 22px;border-radius:10px;background:#fff;color:#2563eb;text-decoration:none;font-weight:600}
+section{padding:80px 8%}
+.card{background:#111827;border-radius:18px;padding:25px;margin:15px 0}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:20px}
+.tag{display:inline-block;background:#1e3a8a;padding:8px 14px;border-radius:999px;margin:5px}
+footer{text-align:center;padding:30px}
+@media(max-width:768px){.hero h1{font-size:2.3rem}}
+</style>
+</head>
+<body>
+<nav>
+<a href="#about">About</a>
+<a href="#exp">Experience</a>
+<a href="#skills">Skills</a>
+<a href="#contact">Contact</a>
+</nav>
+
+<div class="hero">
+<div>
+<h1>YOOTTHAPOOM JAIN</h1>
+<h2 id="typing"></h2>
+<p>Service-minded professional with experience in Customer Service, Help Desk Support and Sales Consultation. Fast learner with strong communication and problem-solving skills.</p>
+<a class="btn" href="Yootthapoom_Resume.pdf" download>Download Resume</a>
+</div>
+</div>
+
+<section id="about">
+<h2>About Me</h2>
+<div class="card">Customer-focused professional based in Bangkok, Thailand. Experienced in customer support, troubleshooting, and building strong customer relationships.</div>
+</section>
+
+<section id="exp">
+<h2>Experience</h2>
+<div class="grid">
+<div class="card"><h3>UNIQLO Thailand</h3><p>Customer Service Representative (2026)</p></div>
+<div class="card"><h3>NT National Telecom</h3><p>Help Desk Support (2025)</p></div>
+<div class="card"><h3>COWAY Thailand</h3><p>Sales & Customer Consultant (2022-2023)</p></div>
+</div>
+</section>
+
+<section id="skills">
+<h2>Skills</h2>
+<div>
+<span class="tag">Customer Service</span>
+<span class="tag">Help Desk</span>
+<span class="tag">Problem Solving</span>
+<span class="tag">English</span>
+<span class="tag">Microsoft Office</span>
+<span class="tag">Technical Support</span>
+</div>
+</section>
+
+<section id="contact">
+<h2>Contact</h2>
+<div class="card">
+<p>📞 064-145-3723</p>
+<p>📧 fairyootthapoom22@gmail.com</p>
+<p>📍 Bangkok, Thailand</p>
+</div>
+</section>
+
+<footer>© 2026 Yootthapoom Jain</footer>
+
+<script>
+const roles=["Customer Service Representative","Help Desk Support","Customer Support Specialist"];
+let i=0,j=0,d=false;
+function t(){
+let w=roles[i];
+document.getElementById('typing').textContent=w.slice(0,j);
+if(!d){j++;if(j>w.length){d=true;setTimeout(t,1000);return;}}
+else{j--;if(j==0){d=false;i=(i+1)%roles.length;}}
+setTimeout(t,d?50:100);
+}
+t();
+</script>
+</body>
+</html>
